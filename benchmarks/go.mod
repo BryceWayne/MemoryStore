@@ -9,7 +9,7 @@ replace github.com/BryceWayne/MemoryStore/v2 => ..
 require (
 	github.com/BryceWayne/MemoryStore/v2 v2.0.0-00010101000000-000000000000
 	github.com/allegro/bigcache/v3 v3.2.0
-	github.com/coocood/freecache v1.2.7
+	github.com/coocood/freecache v1.2.8
 	github.com/dgraph-io/ristretto/v2 v2.4.2
 	github.com/maypok86/otter/v2 v2.4.0
 	github.com/patrickmn/go-cache v2.1.0+incompatible
